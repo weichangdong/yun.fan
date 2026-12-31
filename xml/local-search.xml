@@ -8,7 +8,7 @@
     <link href="{{ [url, post.path] | urlJoin | uriencode }}"/>
     <url>{{ [url, post.path] | urlJoin | uriencode }}</url>
     {% if content %}
-    <content type="html"><![CDATA[{{ post.content | noControlChars | safe }}]]></content>
+    <content type="html"><![CDATA[{{ post.content | noControlChars | searchExcerpt }}]]></content>
     {% endif %}
     {% if post.categories and post.categories.length>0 %}
     <categories>
