@@ -2,6 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>http://yun.fan/2027-01-02/%E9%A3%98%E8%8D%A1%E7%9A%84%E7%81%B5%E9%AD%82/</loc>
+    
+    <lastmod>2027-01-02</lastmod>
+    
+  </url>
+  
+  <url>
+    <loc>http://yun.fan/2027-01-02/2027%E5%B9%B4%E5%B7%A6%E6%89%8B%E5%A5%8B%E6%96%97%E5%AE%A3%E8%A8%80/</loc>
+    
+    <lastmod>2027-01-02</lastmod>
+    
+  </url>
+  
+  <url>
     <loc>http://yun.fan/2026-12-31/keepfree%20keephappy/</loc>
     
     <lastmod>2026-12-31</lastmod>
@@ -3448,7 +3462,7 @@
 
   <url>
     <loc>http://yun.fan/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -3456,14 +3470,14 @@
   
   <url>
     <loc>http://yun.fan/tags/%E5%85%84%E5%BC%9F/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
     <loc>http://yun.fan/tags/%E8%AE%BA%E8%8B%B1%E9%9B%84/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
